@@ -1,0 +1,3 @@
+import requests
+res = requests.get("https://jp.mercari.com/")
+print(f"メルカリのステータス: {res.status_code}")
